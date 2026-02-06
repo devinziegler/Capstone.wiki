@@ -6,7 +6,7 @@ Therefore, modern malware is capable of avoiding detection, remaining resilient 
 The approach for the project will be the employment of virtual machines for safe infection with known samples of malware and subsequent forensic examinations and analysis. The virtual machine running the Windows environment will be utilized as the victim system, while additional virtual machines may be utilized for monitoring alongside the victim system. Prior to the malware’s execution, baseline system-state snapshot information will be obtained as well as any forensic information. The malware will then be injected using safe execution vectors such as a phishing email attachment.
 
 After execution of this malware, system changes will involve analyzing file system access, registry modification, processes, persistence mechanisms, and network activities. The focus of this project will be on identifying malware artifacts that can be of great value to forensic examiners who will conduct an investigation on the system. The result of this project will be a case study on how malware impacts a system and what can be retrieved through carrying out a forensic investigation.
+
 ## Scope
 
-## References
 
