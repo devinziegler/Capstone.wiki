@@ -1,10 +1,10 @@
 ## Problem Statement
 
-Persistence techniques allow malware to survive reboots and evade removal, making them a critical focus during incident response and forensic investigations. However, identifying persistence mechanisms manually can be time-consuming and error-prone, especially when malware blends into legitimate system behavior. Artificial intelligence offers an opportunity to assist analysts by identifying patterns associated with persistence techniques across multiple system artifacts. There is a need for an AI-assisted approach that helps detect and classify malware persistence mechanisms using forensic evidence collected from infected systems.
+Persistence techniques make it possible for a malware to always restart even after a reboot of a system. Persistence techniques are very instrumental during a forensic analysis; thus, they are a major focus of security analysis. Identifying these technologies using a manual method may take a very long period since these malware may seem to behave in a legitimate manner. AI provides a good chance to detect patterns related to persistence technologies across various system artifacts. A need exists for an AI-assisted mechanism aimed at identifying malware persistence technologies using forensic evidence obtained from infected systems.
 
 ## Problem Solution
 
-This project will execute malware samples inside a Windows virtual machine and collect forensic artifacts related to persistence, including registry keys, scheduled tasks, startup folders, and services. These artifacts will be labeled and used to train a machine learning model capable of identifying suspicious persistence behavior. The system will assist analysts by highlighting artifacts most likely associated with malware persistence based on learned patterns.
+In this project, the malware samples will be executed within a Windows virtual machine using a Windows operating system. Forensic evidentiary items related to malware persistence will be collected in the form of registry keys, scheduled tasks, startup folders, and services. These collected items will then be used to train a machine learning model that can be used to detect possible connections to malware persistence in the future.
 
 ## Scope
 
