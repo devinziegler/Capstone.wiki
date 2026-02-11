@@ -2,7 +2,7 @@
 
 ## Capstone Topic Ideas
 * [Topic 1](https://github.com/devinziegler/Capstone/wiki/Capstone-Topic-1)
-* [Topic 2]()
+* [Topic 2](https://github.com/devinziegler/Capstone/wiki/Capstone-Topic-2(backup))
 
 ## Literature Review
 * [Topic 1 Literature Review](https://github.com/devinziegler/Capstone/wiki/Literature-Review)
