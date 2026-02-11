@@ -32,4 +32,4 @@ Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzi
 
 Zalesskiy, Jack. “How to Create a Sandbox Environment (for Malware Analysis) .” ANY.RUN’s Cybersecurity Blog, 29 Feb. 2024, any.run/cybersecurity-blog/how-to-create-a-sandbox/. 
 
-
+Wong, Miuyin Yong, et al. An inside Look into the Practice of Malware Analysis, 15 Nov. 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
