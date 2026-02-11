@@ -20,5 +20,7 @@ Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” A
 
 “Mitre ATT&CK®.” MITRE ATT&CK®, 12 Feb. 2015, attack.mitre.org/. 
 
+Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
+
 
 
