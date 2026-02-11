@@ -4,7 +4,7 @@
 
 ## Introduction
 
-The major foundation of research concerning controlled malware execution is typically implemented within a dynamic sandbox environment that enables researchers to analyze malicious activities within isolated virtual systems. Several research studies have developed different technical implementations on the effective automation of malware detonation within sandboxed virtual machines to observe different runtime activities such as file changes, registry changes, and network communications. For example, researchers developed Cuckoo Sandbox to create an open-source framework based on automated dynamic analysis that enables malware execution with detailed behavioral reports [1]. Furthermore, TTAnalyze proposed a system-level emulation technique to monitor instruction-level traces within malware to effectively detect polymorphic malware activities [2]. Moreover, different research studies on CWSandbox showed the effectiveness of system call intercepts in malware analysis on Windows operating systems to monitor persistence mechanisms within malware runtime system activities [3]. Although different studies contributed significantly to the development of behavioral malware analysis techniques, such research studies still primarily focused on runtime activities.
+The major foundation of research concerning controlled malware execution is typically implemented within a dynamic sandbox environment that enables researchers to analyze malicious activities within isolated virtual systems. Several research studies have developed different technical implementations on the effective automation of malware detonation within sandboxed virtual machines to observe different runtime activities such as file changes, registry changes, and network communications. For example, researchers developed Cuckoo Sandbox to create an open-source framework based on automated dynamic analysis that enables malware execution with detailed behavioral reports [1]. Furthermore, TTAnalyze proposed a system-level emulation technique to monitor instruction-level traces within malware to effectively detect polymorphic malware activities. [3]. Although different studies contributed significantly to the development of behavioral malware analysis techniques, such research studies still primarily focused on runtime activities.
 
 
 ## Conclusion
@@ -16,7 +16,7 @@ The major foundation of research concerning controlled malware execution is typi
 
 Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
 
-Malware Analysis | CISA, www.cisa.gov/resources-tools/services/malware-analysis. 
+
 
 Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
 
