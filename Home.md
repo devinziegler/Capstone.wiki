@@ -3,3 +3,6 @@
 ## Capstone Topic Ideas
 * [Topic 1](https://github.com/devinziegler/Capstone/wiki/Capstone-Topic-1)
 * [Topic 2]()
+
+## Literature Review
+* [Topic 1 Literature Review]()
