@@ -12,5 +12,4 @@
 
 ## References
 
-Egele et al., “A Survey on Automated Dynamic Malware Analysis”
-https://www.cs.ucsb.edu/~chris/research/doc/ndss11_survey.pdf
+Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
