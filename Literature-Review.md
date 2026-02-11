@@ -9,6 +9,7 @@ The major foundation of research concerning controlled malware execution is typi
 
 Further research extended large-scale sandbox data analysis and behavioral clustering of malware samples. For example, the Anubis sandbox platform provided advanced automated behavioral profiling and classification of malicious binaries using controlled execution environments [4]. Graziano et al. presented the analysis of data gathered from public dynamic analysis sandboxes to mine patterns of intelligence and identify shared behavioral traits among malware families [5]. Academic contributions in the development of custom sandbox environments further underlined that a separated virtual infrastructure is a desirable condition for controlled behavioral observation and safe experimentation.
 
+Testing malware by design is a difficult task. Sand-boxed environments allow for more secure testing in a reduced risk environment. These environments are isolated from other systems to keep the malicious program from infecting unintended systems, this is especially important for zero day exploits when the exact intentions of the malware are unknown (Zalesskiy, Jack). Our project will expand on this source by not only creating a sandbox but executing malware inside it and analyzing the results. By isolating the target system, a controlled environment is created allowing for reproducible testing and capturing snapshots at any given time. Furthermore, our environment may have multiple machines in one sandbox to see how the malware replicates and moves laterally across a network. 
 
 ## Major Works
 
@@ -20,22 +21,22 @@ Further research extended large-scale sandbox data analysis and behavioral clust
 
 ## References
 
-1. Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
+Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
 
-2. Singh, Sudeep, and Roy Tay. “Operation Neusploit: APT28 Uses CVE-2026-21509: ThreatLabz.” Operation Neusploit: APT28 Uses CVE-2026-21509 | ThreatLabz, Zscaler, 3 Feb. 2026, www.zscaler.com/blogs/security-research/apt28-leverages-cve-2026-21509-operation-neusploit. 
+Singh, Sudeep, and Roy Tay. “Operation Neusploit: APT28 Uses CVE-2026-21509: ThreatLabz.” Operation Neusploit: APT28 Uses CVE-2026-21509 | ThreatLabz, Zscaler, 3 Feb. 2026, www.zscaler.com/blogs/security-research/apt28-leverages-cve-2026-21509-operation-neusploit. 
 
-3. Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
+Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
 
-4. “Mitre ATT&CK®.” MITRE ATT&CK®, 12 Feb. 2015, attack.mitre.org/. 
+“Mitre ATT&CK®.” MITRE ATT&CK®, 12 Feb. 2015, attack.mitre.org/. 
 
-5. Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
+Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
 
-6. “Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
+“Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
 
-7. Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
+Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
 
-8. Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzing and comparing the effectiveness of malware detection: A study of machine learning approaches. Heliyon, 10(1), e23574. https://doi.org/10.1016/j.heliyon.2023.e23574 
+Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzing and comparing the effectiveness of malware detection: A study of machine learning approaches. Heliyon, 10(1), e23574. https://doi.org/10.1016/j.heliyon.2023.e23574 
 
-9. Zalesskiy, Jack. “How to Create a Sandbox Environment (for Malware Analysis) .” ANY.RUN’s Cybersecurity Blog, 29 Feb. 2024, any.run/cybersecurity-blog/how-to-create-a-sandbox/. 
+Zalesskiy, Jack. “How to Create a Sandbox Environment (for Malware Analysis) .” ANY.RUN’s Cybersecurity Blog, 29 Feb. 2024, any.run/cybersecurity-blog/how-to-create-a-sandbox/. 
 
-10. Behavioural Analysis of Malware Using Custom Sandbox Environments Master Thesis, projekter.aau.dk/projekter/files/320572089/10012020_Tarik_Muhovic_NDS_Master_Thesis.pdf. 
+Behavioural Analysis of Malware Using Custom Sandbox Environments Master Thesis, projekter.aau.dk/projekter/files/320572089/10012020_Tarik_Muhovic_NDS_Master_Thesis.pdf. 
