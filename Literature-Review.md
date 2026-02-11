@@ -24,3 +24,5 @@ Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis 
 
 “Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
 
+Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
+
