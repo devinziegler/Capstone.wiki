@@ -16,7 +16,7 @@ The major foundation of research concerning controlled malware execution is typi
 
 Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
 
-
+Singh, Sudeep, and Roy Tay. “Operation Neusploit: APT28 Uses CVE-2026-21509: ThreatLabz.” Operation Neusploit: APT28 Uses CVE-2026-21509 | ThreatLabz, Zscaler, 3 Feb. 2026, www.zscaler.com/blogs/security-research/apt28-leverages-cve-2026-21509-operation-neusploit. 
 
 Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
 
