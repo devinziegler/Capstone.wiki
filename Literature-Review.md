@@ -7,6 +7,9 @@
 The major foundation of research concerning controlled malware execution is typically implemented within a dynamic sandbox environment that enables researchers to analyze malicious activities within isolated virtual systems. Several research studies have developed different technical implementations on the effective automation of malware detonation within sandboxed virtual machines to observe different runtime activities such as file changes, registry changes, and network communications. For example, researchers developed Cuckoo Sandbox to create an open-source framework based on automated dynamic analysis that enables malware execution with detailed behavioral reports [1]. Furthermore, TTAnalyze proposed a system-level emulation technique to monitor instruction-level traces within malware to effectively detect polymorphic malware activities. [3]. Although different studies contributed significantly to the development of behavioral malware analysis techniques, such research studies still primarily focused on runtime activities.
 
 
+## Major Works
+
+
 ## Conclusion
 
 
