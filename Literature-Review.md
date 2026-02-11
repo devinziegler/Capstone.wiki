@@ -22,5 +22,5 @@ Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” A
 
 Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
 
-
+“Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
 
