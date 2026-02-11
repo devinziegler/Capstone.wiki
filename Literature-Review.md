@@ -20,22 +20,22 @@ Further research extended large-scale sandbox data analysis and behavioral clust
 
 ## References
 
-Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
+1. Kent, Karen, et al. “Guide to Integrating Forensic Techniques into Incident Response.” CSRC, 1 Sept. 2006, csrc.nist.gov/pubs/sp/800/86/final#. 
 
-Singh, Sudeep, and Roy Tay. “Operation Neusploit: APT28 Uses CVE-2026-21509: ThreatLabz.” Operation Neusploit: APT28 Uses CVE-2026-21509 | ThreatLabz, Zscaler, 3 Feb. 2026, www.zscaler.com/blogs/security-research/apt28-leverages-cve-2026-21509-operation-neusploit. 
+2. Singh, Sudeep, and Roy Tay. “Operation Neusploit: APT28 Uses CVE-2026-21509: ThreatLabz.” Operation Neusploit: APT28 Uses CVE-2026-21509 | ThreatLabz, Zscaler, 3 Feb. 2026, www.zscaler.com/blogs/security-research/apt28-leverages-cve-2026-21509-operation-neusploit. 
 
-Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
+3. Wong, Miuyi Yong. “An inside Look into the Practice of Malware Analysis.” An Inside Look into the Practice of Malware Analysis, 2021, blough.ece.gatech.edu/research/papers/ccs21.pdf. 
 
-“Mitre ATT&CK®.” MITRE ATT&CK®, 12 Feb. 2015, attack.mitre.org/. 
+4. “Mitre ATT&CK®.” MITRE ATT&CK®, 12 Feb. 2015, attack.mitre.org/. 
 
-Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
+5. Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis Security, 20 July 2025, fidelissecurity.com/threatgeek/threat-detection-response/sandbox-analysis-for-malware-detection/. 
 
-“Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
+6. “Malware Analysis: Steps & Examples.” CrowdStrike, www.crowdstrike.com/en-us/cybersecurity-101/malware/malware-analysis/. 
 
-Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
+7. Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
 
-Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzing and comparing the effectiveness of malware detection: A study of machine learning approaches. Heliyon, 10(1), e23574. https://doi.org/10.1016/j.heliyon.2023.e23574 
+8. Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzing and comparing the effectiveness of malware detection: A study of machine learning approaches. Heliyon, 10(1), e23574. https://doi.org/10.1016/j.heliyon.2023.e23574 
 
-Zalesskiy, Jack. “How to Create a Sandbox Environment (for Malware Analysis) .” ANY.RUN’s Cybersecurity Blog, 29 Feb. 2024, any.run/cybersecurity-blog/how-to-create-a-sandbox/. 
+9. Zalesskiy, Jack. “How to Create a Sandbox Environment (for Malware Analysis) .” ANY.RUN’s Cybersecurity Blog, 29 Feb. 2024, any.run/cybersecurity-blog/how-to-create-a-sandbox/. 
 
-Behavioural Analysis of Malware Using Custom Sandbox Environments Master Thesis, projekter.aau.dk/projekter/files/320572089/10012020_Tarik_Muhovic_NDS_Master_Thesis.pdf. 
+10. Behavioural Analysis of Malware Using Custom Sandbox Environments Master Thesis, projekter.aau.dk/projekter/files/320572089/10012020_Tarik_Muhovic_NDS_Master_Thesis.pdf. 
