@@ -5,4 +5,4 @@
 * [Topic 2]()
 
 ## Literature Review
-* [Topic 1 Literature Review]()
+* [Topic 1 Literature Review](https://github.com/devinziegler/Capstone/wiki/Literature-Review)
