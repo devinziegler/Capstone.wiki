@@ -26,3 +26,4 @@ Awasthi, Kriti. “Sandbox Analysis for Malware Detection Explained.” Fidelis 
 
 Saeed, Mariwan Ahmed Hama. "Malware in computer systems: Problems and solutions." IJID (International Journal on Informatics for Development) 9.1 (2020): 1-8.
 
+Azeem, M., Khan, D., Iftikhar, S., Bawazeer, S., & Alzahrani, M. (2024). Analyzing and comparing the effectiveness of malware detection: A study of machine learning approaches. Heliyon, 10(1), e23574. https://doi.org/10.1016/j.heliyon.2023.e23574 
