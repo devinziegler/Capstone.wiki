@@ -15,6 +15,11 @@ Testing malware by design is a difficult task. Sand-boxed environments allow for
 
 In a ThreatLabz report on Operation Neusploit, they examine a January 2026 campaign attributed to APT28 that exploited CVE-2026-21509 through malicious RTF documents targeting Central and Eastern Europe. The attack chain involved multi-stage payload delivery, including a dropper that deployed either MiniDoor, an Outlook VBA-based email stealer, or PixyNetLoader, a loader that established persistence through COM hijacking and scheduled tasks. PixyNetLoader ultimately extracted shellcode hidden within a PNG file using steganography and launched a .NET-based Covenant Grunt implant that communicated through legitimate cloud APIs for command and control.(2) Their report provides a detailed technical insight into modern malware staging, evasion, in-memory execution, and persistence mechanisms. However, even though this work was beneficial in documenting a real-world threat campaign, our work will still be necessary because this project focuses on intentionally deploying malware in a controlled environment to analyze infection and spread in real time rather than solely analyzing an observed attack from the past. 
 
+
+CrowdStrike’s article provides an overview of malware analysis techniques, including static, dynamic, and hybrid approaches. It also covers cases such as malware detection, incident response, and threat hunting, highlighting the role of tools like CrowdStrike’s Falcon Sandbox in automating and enhancing analysis. Static analysis examines files for indicators like hashes and strings without running the code, while dynamic analysis involves executing the code in a sandbox to observe its behavior. Hybrid analysis combines both methods to detect more sophisticated malware. Falcon Sandbox provides insights into file, network, and memory activity, helping to identify evasive threats. While automation is key, manual code reversing remains crucial for uncovering hidden malware capabilities.(6) While this article is useful for understanding analysis techniques, our work is still needed as it deals with specific data rather than ideas or concepts. 
+
+
+
 ## Conclusion
 
 
