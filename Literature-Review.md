@@ -25,6 +25,10 @@ This article from the University of Halabja in Iraq explains that malware is mal
 
 ## Conclusion
 
+In conclusion, while significant progress has been made in malware analysis through the development of controlled sandbox environments and automated behavioral analysis frameworks, gaps remain in fully understanding and responding to malware in real-time. Previous research, including major works such as Cuckoo Sandbox, Anubis, and TTAnalyze, has greatly contributed to the automation of dynamic analysis and the behavioral profiling of malware. However, these studies largely focus on runtime activities, often relying on historical attack patterns rather than direct interaction with malware in controlled, isolated environments. Our project aims to build upon their work by introducing a more comprehensive approach to malware testing, specifically by focusing on real-time execution within a sandbox and detailed monitoring of malware behavior, including how it would spread across multiple machines in a network. Unlike previous studies that primarily analyze past attacks or provide broad concepts, our work will provide a hands-on, reproducible testing environment, offering deeper insights into infection mechanisms, spreading strategies, and persistence methods. Ultimately, our approach enhances the understanding of current and future malware threats, providing valuable data for both researchers and cybersecurity professionals.
+
+
+
 
 
 
