@@ -1,9 +1,6 @@
 ## Review of Prior Work on Malware Analysis
 
 
-
-## Introduction
-
 The major foundation of research concerning controlled malware execution is typically implemented within a dynamic sandbox environment that enables researchers to analyze malicious activities within isolated virtual systems. Several research studies have developed different technical implementations on the effective automation of malware detonation within sandboxed virtual machines to observe different runtime activities such as file changes, registry changes, and network communications. 
 
 ## Major Works
@@ -15,6 +12,8 @@ Further research extended large-scale sandbox data analysis and behavioral clust
 
 Testing malware by design is a difficult task. Sand-boxed environments allow for more secure testing in a reduced risk environment. These environments are isolated from other systems to keep the malicious program from infecting unintended systems, this is especially important for zero day exploits when the exact intentions of the malware are unknown (9). Our project will expand on this source by not only creating a sandbox but executing malware inside it and analyzing the results. By isolating the target system, a controlled environment is created allowing for reproducible testing and capturing snapshots at any given time. Furthermore, our environment may have multiple machines in one sandbox to see how the malware replicates and moves laterally across a network. 
 
+
+In a ThreatLabz report on Operation Neusploit, they examine a January 2026 campaign attributed to APT28 that exploited CVE-2026-21509 through malicious RTF documents targeting Central and Eastern Europe. The attack chain involved multi-stage payload delivery, including a dropper that deployed either MiniDoor, an Outlook VBA-based email stealer, or PixyNetLoader, a loader that established persistence through COM hijacking and scheduled tasks. PixyNetLoader ultimately extracted shellcode hidden within a PNG file using steganography and launched a .NET-based Covenant Grunt implant that communicated through legitimate cloud APIs for command and control.(2) Their report provides a detailed technical insight into modern malware staging, evasion, in-memory execution, and persistence mechanisms. However, even though this work was beneficial in documenting a real-world threat campaign, our work will still be necessary because this project focuses on intentionally deploying malware in a controlled environment to analyze infection and spread in real time rather than solely analyzing an observed attack from the past. 
 
 ## Conclusion
 
