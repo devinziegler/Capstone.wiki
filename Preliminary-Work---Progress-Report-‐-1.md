@@ -6,3 +6,6 @@ This week I focused on preparing the infrastructure required for the malware ana
 ## Project Plan
 
 1 - [Proxmox Any Run Prelimnary Research](https://github.com/devinziegler/Capstone/wiki/Proxmox--Any-Run-Prelimnary-Research)
+
+## Sources
+[Graphical User Interface, pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com. Accessed 11 Apr. 2026. ](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com)
