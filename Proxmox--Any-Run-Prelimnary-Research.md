@@ -15,10 +15,13 @@ Proceeding from the experiment design, the malware analysis procedure within the
 * Forensic artifacts are collected for later analysis\
 # Figure 1
 <img width="1257" height="860" alt="image" src="https://github.com/user-attachments/assets/4beac0ac-9961-4d1e-8268-8d4d46749234" />
+
 # Figure 2
 <img width="733" height="392" alt="image" src="https://github.com/user-attachments/assets/67854e8e-f1c7-4de5-8aba-31a39a28e388" />
+
 # Figure 3
 <img width="1311" height="481" alt="image" src="https://github.com/user-attachments/assets/007dbadf-1972-4197-886f-02d4acafe437" />
+
 
 
 ## Any.run Sandbox Analysis
