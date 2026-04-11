@@ -13,7 +13,7 @@ Proceeding from the experiment design, the malware analysis procedure within the
 * A malware sample is transferred and executed within the isolated VM
 * System changes are monitored including registry modifications, scheduled tasks, and services
 * Forensic artifacts are collected for later analysis
-<img width="842" height="431" alt="image" src="https://github.com/user-attachments/assets/e2761937-6b98-4da2-acb4-70a336ecbc0b" />
+<img width="733" height="392" alt="image" src="https://github.com/user-attachments/assets/67854e8e-f1c7-4de5-8aba-31a39a28e388" />
 
 
 ## Any.run Sandbox Analysis
