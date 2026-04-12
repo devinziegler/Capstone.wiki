@@ -14,7 +14,7 @@ After the virtual analysis environment is prepared, artifacts will need to be ge
 <img width="733" height="392" alt="image" src="https://github.com/user-attachments/assets/67854e8e-f1c7-4de5-8aba-31a39a28e388" />
 
 # Figure 3
-<img width="1311" height="481" alt="image" src="https://github.com/user-attachments/assets/007dbadf-1972-4197-886f-02d4acafe437" />
+<img width="764" height="464" alt="image" src="https://github.com/user-attachments/assets/4607a470-1c93-440b-9c9b-bfd3c34634ca" />
 
 
 
