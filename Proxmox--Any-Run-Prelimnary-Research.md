@@ -8,7 +8,7 @@ After the virtual analysis environment is prepared, artifacts will need to be ge
 * Proceeding from the experiment design, the malware analysis procedure within the Proxmox environment will follow these steps:Windows 10 virtual machine was established using the Proxmox platform, as illustrated in Figure 1. The baseline snapshot was captured before executing the malware. System activities at baseline, which include processes and connections, were examined in the virtual machine environment. System activities that may be associated with the malware were recorded after executing the malware, as illustrated in Figure 1.tifacts are collected for later analysis.
 
 # Figure 1
-<img width="1257" height="860" alt="image" src="https://github.com/user-attachments/assets/4beac0ac-9961-4d1e-8268-8d4d46749234" />
+<img width="558" height="345" alt="image" src="https://github.com/user-attachments/assets/802ab8c8-91ba-411a-8b03-56d194dd185e" />
 
 # Figure 2
 <img width="733" height="392" alt="image" src="https://github.com/user-attachments/assets/67854e8e-f1c7-4de5-8aba-31a39a28e388" />
