@@ -7,7 +7,7 @@ This week we focused on preparing the infrastructure required for the malware an
 
 Documentation:
 
-1 - [Proxmox Any Run Prelimnary Research](https://github.com/devinziegler/Capstone/wiki/Proxmox--Any-Run-Prelimnary-Research)
+1 - [Steps to be performed](https://github.com/devinziegler/Capstone/wiki/Proxmox--Any-Run-Prelimnary-Research)
 
 ## Sources
 [Graphical User Interface, pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com. Accessed 11 Apr. 2026. ](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com)
