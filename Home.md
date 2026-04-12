@@ -8,3 +8,4 @@
 * [Topic 1 Literature Review](https://github.com/devinziegler/Capstone/wiki/Literature-Review)
 
 ## Methodology
+* [Methodology](https://github.com/devinziegler/Capstone/wiki/Methodology)
