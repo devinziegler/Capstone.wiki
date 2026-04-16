@@ -11,7 +11,7 @@ During the current week, work has been done finding analysis tools and technique
 
 ## Project Plan
 
-[1 - Observation of system after execution]()
+[1 - Observation of system after execution](https://github.com/devinziegler/Capstone/wiki/Analysis-of-system-after-execution)
 
 ## Sources
 
