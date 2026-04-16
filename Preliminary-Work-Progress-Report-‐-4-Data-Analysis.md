@@ -16,4 +16,5 @@ During the current week, work has been done finding analysis tools and technique
 ## Sources
 
 [NIST 800-86](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf)
+
 [How to Handle Data Acquisition in Digital Forensics](https://www.eccouncil.org/cybersecurity-exchange/computer-forensics/data-acquisition-digital-forensics/)
