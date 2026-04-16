@@ -2,7 +2,7 @@ During the current week, work has been done finding analysis tools and technique
 
 * Image the infected system, using tools like autopsy mark artifices and organize evidence and data that relate to malicious activity. 
 
-* Wireshark captures (PCAP) shouls be organized in CSV or spreadsheet. 
+* Wireshark captures (PCAP) should be organized in CSV or spreadsheet. 
 
 * Timestamp every change in the system after the malware has been executed.
 
