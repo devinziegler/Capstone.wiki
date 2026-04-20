@@ -10,6 +10,6 @@ Documentation:
 1 - [Operations to be performed on Anyrun/Proxmox](https://github.com/devinziegler/Capstone/wiki/Proxmox--Any-Run-Prelimnary-Research)
 
 ## Sources
-[Graphical User Interface, pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com. Accessed 11 Apr. 2026. ](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html?utm_source=chatgpt.com)
+[Graphical User Interface, pve.proxmox.com/pve-docs/chapter-pve-gui.html Accessed 11 Apr. 2026. ](https://pve.proxmox.com/pve-docs/chapter-pve-gui.html)
 
 [Any.run. “A Guide to Malware Analysis with a Sandbox.” ANY.RUN’s Cybersecurity Blog, 17 Oct. 2023, any.run/cybersecurity-blog/malware-analysis-in-a-sandbox/](https://any.run/cybersecurity-blog/malware-analysis-in-a-sandbox/)
