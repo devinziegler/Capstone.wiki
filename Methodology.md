@@ -35,17 +35,13 @@ The sample will be reviewed prior to execution to confirm it is suitable for con
 
 **Analytical Procedure**
 
- - Environment Initialization:
-   A clean virtual system image will be created in Any.run. Baseline system properties such as running processes, registry state, network activity, and file structure will be recorded.
-
- - Malware Execution:
-   The phishing payload will be executed inside the sandbox. System activity will be continuously monitored and recorded through Any.run’s reporting tools.
-
- - Artifact Collection:
-   Data collected will include file system changes, newly created or modified registry keys, spawned processes, network connections, memory dumps, and extracted IOCs (Indicators of Compromise).
-
- - Post-Execution Analysis:
-   The recorded artifacts will be examined to determine the malware’s impact on the system, persistence mechanisms, and communication behavior.
+1. Environment Initialization
+* Create Windows virtual machine in Proxmox
+* Record baseline system state:
+* running processes
+* CPU/memory usage
+* file system structure
+* Take VM snapshot for recovery
 
 **Data Analysis**
 
