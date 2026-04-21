@@ -22,10 +22,10 @@ The analysis will be conducted using both a local virtualized system and a cloud
 **Malware Sample**
 
 * Source:
-Malware samples are obtained from curated repositories such as GitHub (malware4edu) to ensure safe and educational use.
+Malware samples were obtained from https://github.com/ashemery/malware4edu to ensure safe and educational use.
 
 * Type:
-Phishing-delivered malware (e.g., loader-style malware such as Hancitor or controlled ransomware sample)
+Phishing-delivered malware loader-style malware such as Hancitor 
 
 * Delivery Method:
 The malware will be executed as a simulated phishing attachment to replicate real-world attack scenarios.
