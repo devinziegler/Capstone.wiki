@@ -98,6 +98,6 @@ All collected artifacts will be analyzed using digital forensic techniques to as
 
 
 
-**Expected Outcome**
+**Post-Execution Analysis**
 
-The expected result of this project is a detailed analysis demonstrating how phishing-delivered malware impacts a system and what forensic artifacts are generated during execution. The findings will provide insight into how investigators can detect, analyze, and respond to malware infections.
+After the successful execution of the malware delivered through phishing attacks (Hancitor), an examination will be performed after its execution based on a comparison between normal behavior of the system and abnormal behavior following infection to detect the impact of the malicious software on the system. The examination will include identifying the processes created, files created, registry actions taken, and communications over the network due to the infection. Additionally, the effects will be cross-referenced with the observations made using the Any.run platform.
