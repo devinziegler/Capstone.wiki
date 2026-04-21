@@ -43,16 +43,50 @@ The sample will be reviewed prior to execution to confirm it is suitable for con
 * file system structure
 * Take VM snapshot for recovery
 
+**Malware Execution**
+
+* Transfer malware sample into VM
+* Execute sample as a simulated phishing attachment
+* Observe system behavior during execution
+
+**Sandbox Execution**
+* Upload malware sample to Any.run
+* Execute within Windows sandbox
+* Monitor:
+* process tree
+* network activity
+* file changes
+
+**Artifact Collection**
+
+Data collected will include:
+
+* Process creation and parent-child relationships
+* File system changes (created/modified files)
+* Registry modifications and persistence mechanisms
+* Network connections (IP addresses, domains)
+* Indicators of compromise (IOCs)
+
+
+**Post-Execution Analysis**
+
+* Compare system state before and after execution
+* Identify persistence mechanisms
+* Analyze communication behavior
+* Extract and document IOCs
+
 **Data Analysis**
 
 All collected artifacts will be analyzed using digital forensic techniques to assess:
 
- - The nature and scope of system modifications.
+*The nature and scope of system modifications.
 
- - Evidence that would support attribution or timeline reconstruction during an investigation.
+*Evidence that would support attribution or timeline reconstruction during an investigation.
 
- - Potential detection and mitigation strategies based on observed behavior.
+*Potential detection and mitigation strategies based on observed behavior.
+
+
 
 **Expected Outcome**
 
-The expected outcome of this project is a detailed case study demonstrating how forensic examiners can extract and interpret meaningful evidence from malware behavior observed within a sandboxed environment. The study’s insights will aid in understanding malware impact and guide methodology for future forensic investigations.
+The expected result of this project is a detailed analysis demonstrating how phishing-delivered malware impacts a system and what forensic artifacts are generated during execution. The findings will provide insight into how investigators can detect, analyze, and respond to malware infections.
