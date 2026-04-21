@@ -3,6 +3,11 @@
 A controlled malware experiment was carried out to examine the artifacts created during a phishing-based malware infection process. The approach taken in conducting the research outlined here employs a form of experiment whereby observations are made of system behaviors prior to and following the execution of malware to pinpoint differences caused by the infection. From there, the artifacts created during the malware infection process can be isolated and analyzed. The forensic artifacts created can then help shed light on the malware interaction with the system.
 
 The object of this study is a Hancitor sample that is executed following a simulated phishing attack. Hancitor is a type of loader malware often distributed via phishing emails and used to deliver further malicious payloads onto systems that have become infected.
+The experimental framework comprises a virtual machine and a sandbox based in the cloud. As for the virtual machine, Windows 10 VM can be utilized using ProxMox Virtual Environment software. Besides that, Any.run service will help to analyze malware on the basis of a safe sandboxed environment where any activity can be recorded.
+
+In order to verify abnormal system behavior, the proposed approach will rely upon the comparison method, including baseline and post execution comparison. Prior to any further steps, the system has to be evaluated when in the normal condition and with no activities performed. Therefore, normal processes and system performance will be registered to form the baseline.
+
+After that, in order to create a malware impact, it will be necessary to perform a phishing simulation. Specifically, the file with malware code will be executed on a Windows virtual machine in order to emulate a legitimate user's activity. Simultaneously, all types of activity of the system will be recorded during malware execution. The same malware will also run in a sandbox environment.
 
 **Experimental Environment**
 
