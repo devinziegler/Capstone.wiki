@@ -9,6 +9,10 @@ In order to verify abnormal system behavior, the proposed approach will rely upo
 
 After that, in order to create a malware impact, it will be necessary to perform a phishing simulation. Specifically, the file with malware code will be executed on a Windows virtual machine in order to emulate a legitimate user's activity. Simultaneously, all types of activity of the system will be recorded during malware execution. The same malware will also run in a sandbox environment.
 
+The figure Below shows important information on the Malware we will be deploying for our Simulation:
+<img width="1347" height="1255" alt="image" src="https://github.com/user-attachments/assets/75f38f72-1896-43d1-838c-11966c971e0f" />
+
+
 **Experimental Environment**
 
 The analysis will be conducted using both a local virtualized system and a cloud-based sandbox to ensure comprehensive observation of malware behavior.
