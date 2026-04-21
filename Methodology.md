@@ -21,9 +21,17 @@ The analysis will be conducted using both a local virtualized system and a cloud
 
 **Malware Sample**
 
- - Source: A controlled phishing simulation will be used to deliver the malware payload. The sample will represent a realistic phishing infection vector to replicate common attack patterns.
+* Source:
+Malware samples are obtained from curated repositories such as GitHub (malware4edu) to ensure safe and educational use.
 
- - Verification: Before execution, the file will be validated to ensure that it’s genuine malware suitable for analysis and that it poses no risk outside the sandbox environment.
+* Type:
+Phishing-delivered malware (e.g., loader-style malware such as Hancitor or controlled ransomware sample)
+
+* Delivery Method:
+The malware will be executed as a simulated phishing attachment to replicate real-world attack scenarios.
+
+* Verification:
+The sample will be reviewed prior to execution to confirm it is suitable for controlled analysis and does not pose risk outside the testing environment.
 
 **Analytical Procedure**
 
