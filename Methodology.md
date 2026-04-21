@@ -4,13 +4,20 @@ This project will conduct a forensic malware case study using the Any.run sandbo
 
 **Experimental Environment**
 
-The analysis will be carried out in the Any.run interactive sandbox, a virtual environment designed to capture malware behavior safely.
+The analysis will be conducted using both a local virtualized system and a cloud-based sandbox to ensure comprehensive observation of malware behavior.
 
- - Operating System(s): Windows 10 virtual environment, Windows 7 virtual environment, Linux Ubuntu virtual environment (exact build and configuration will be detailed in the final report).
-
- - Tools and Features: Any.run’s integrated behavior monitor, network packet capture, process tree visualization, file modification tracker, and registry activity logs.
-
- - Containment Measures: The sandbox will be isolated from production networks to prevent accidental spread or exfiltration.
+* Operating Systems:
+ * Windows 10 Virtual Machine (primary analysis system)
+ * Optional Linux environment for additional monitoring
+* Platforms and Tools:
+ * Proxmox Virtual Environment for isolated virtual machine setup
+ * Any.run for real-time behavioral analysis
+ * System monitoring tools (built-in OS tools and sandbox reporting features)
+* Containment Measures:
+ * Virtual machine isolated from host system
+ * Snapshots created before execution
+ * No execution on host machine
+ * Sandbox used for secondary validation
 
 **Malware Sample**
 
