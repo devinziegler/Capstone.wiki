@@ -1,7 +1,7 @@
 # Capstone Index
 
 ## Capstone Topic Ideas
-* [Topic 1](https://github.com/devinziegler/Capstone/wiki/Capstone-Topic-1)
+* [Topic 1](https://github.com/devinziegler/Capstone/wiki/Controlled-Malware-Infection-with-Forensic-Analysis)
 * [Topic 2](https://github.com/devinziegler/Capstone/wiki/Capstone-Topic-2(backup))
 
 ## Literature Review
